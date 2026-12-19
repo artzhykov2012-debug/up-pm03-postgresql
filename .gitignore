@@ -1,0 +1,18 @@
+# секреты и локальные настройки
+*.sql
+*.bak
+.env
+postgresql.conf.local
+
+# временные файлы
+*.tmp
+*.log
+~$*
+Thumbs.db
+Desktop.ini
+
+# архивы и резервные копии
+*.zip
+backups/
+screenshots/*
+!screenshots/.gitkeep
